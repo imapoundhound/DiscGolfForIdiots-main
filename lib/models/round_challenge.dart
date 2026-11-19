@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 
 /// Custom exception for model parsing errors
 class ModelParseException implements Exception {
