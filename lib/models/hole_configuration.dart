@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 
 /// Custom exception for hole configuration errors
 class HoleConfigException implements Exception {

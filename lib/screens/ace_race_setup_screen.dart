@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:uuid/uuid.dart';
 import '../models/round.dart';
 import '../services/firestore_services.dart';
@@ -46,7 +46,7 @@ class _AceRaceSetupScreenState extends State<AceRaceSetupScreen> {
                 labelText: 'Holes',
                 border: OutlineInputBorder(),
               ),
-              value: _holeCount,
+              initialValue: _holeCount,
               items: [3, 6, 9, 18].map((h) => DropdownMenuItem(value: h, child: Text('$h holes'))).toList(),
               onChanged: (value) => setState(() => _holeCount = value!),
             ),

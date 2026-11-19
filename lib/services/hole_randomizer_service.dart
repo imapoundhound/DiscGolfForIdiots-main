@@ -1,5 +1,4 @@
 import 'package:uuid/uuid.dart';
-import '../models/game_mode.dart';
 import '../models/hole_configuration.dart';
 
 /// Custom exception for hole randomizer errors
